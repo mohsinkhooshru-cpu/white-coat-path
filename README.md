@@ -2,7 +2,13 @@
 
 A NEET study planner for Classes 11 and 12. Track lectures, notes and previous years’ questions, schedule four revision rounds, and plan study sessions.
 
-Open the GitHub Pages site in your browser. Tap the white coat to set a personal goal. On iPad, use Safari’s Share menu to add the planner to your Home Screen.
+[Open White Coat Path](https://mohsinkhooshru-cpu.github.io/white-coat-path/) in your browser. Tap the white coat to set a personal goal. On iPad, use Safari’s Share menu to add the planner to your Home Screen.
+
+## Lecture counts
+
+The tracker shows total, completed and remaining lectures for the chapters in view. Choose a class or subject to see its totals. Tap **Edit counts → Missing only** to enter several counts at once. Enter 1 for a one-shot, and leave any unknown counts blank.
+
+The initial Physics total covers 127 lectures for Class 11 and 76 for Class 12. The remaining 56 chapters across the syllabus have no assigned lecture count. They only contribute to the total when you set a count or log a lecture.
 
 ## Your study data
 
@@ -16,4 +22,4 @@ The Physics schedule uses Saleem Sir’s [Yakeen NEET 2.0 2027 lecture plan](htt
 
 ## Deployment
 
-The self-contained release is `index.html`. It includes the app, illustration, fonts, icons and third-party notices. GitHub Pages serves it from the root of the `main` branch. Future releases should replace the HTML file at the same address to preserve access to saved progress.
+The self-contained release is `index.html`. It includes the app, illustration, fonts, icons and third-party notices. GitHub Pages serves it from the root of the `gh-pages` branch. The same build is also committed to `main`. Future releases should replace the HTML file at the same address to preserve access to saved progress.
