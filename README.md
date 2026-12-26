@@ -4,6 +4,14 @@ A NEET study planner for Classes 11 and 12. Track lectures, notes and previous y
 
 [Open White Coat Path](https://mohsinkhooshru-cpu.github.io/white-coat-path/) in your browser. Tap the white coat to set a personal goal. On iPad, use Safari’s Share menu to add the planner to your Home Screen.
 
+## Class 12 boards
+
+The default view opens on Class 12 Physics. Tap a subject to change the filter or clear it to show all Class 12 chapters. **Practise now** picks a Physics chapter from your saved progress, prioritising unfinished written work, bookmarked topics and chapters you have already studied. Use **Written practice** for the full checklist and the calendar icon to schedule a prompt. Marking a linked task complete in Planner checks off the same item in its chapter.
+
+Under **Settings → General → Study mode**, choose **NEET · Classes 11 and 12** to resume the full syllabus. Class 11 progress, notes, tasks and dates stay saved during the pause. General tasks without a linked chapter remain visible in both modes. Backups include both classes.
+
+The initial Class 12 Physics list contains 15 PW lecture groups and one experimental skills entry. The four written practice items per group are study suggestions. Verify topic coverage with your school. See [AMU school examinations](https://www.amucontrollerexams.com/page/view/school-examination-1575370910) for examination notices.
+
 ## Lecture counts
 
 The tracker shows total, completed and remaining lectures for the chapters in view. Choose a class or subject to see its totals. Tap **Edit counts → Missing only** to enter several counts at once. Enter 1 for a one-shot, and leave any unknown counts blank.
